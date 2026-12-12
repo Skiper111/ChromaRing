@@ -1,0 +1,331 @@
+<resources>
+    <settings>
+        <setting propertyKey="@Properties.Slot1" title="@Strings.Slot1Title">
+            <settingConfig type="list">
+                <listEntry value="0">@Strings.MetSteps</listEntry>
+                <listEntry value="1">@Strings.MetHR</listEntry>
+                <listEntry value="2">@Strings.MetCal</listEntry>
+                <listEntry value="3">@Strings.MetFloors</listEntry>
+                <listEntry value="4">@Strings.MetDist</listEntry>
+                <listEntry value="5">@Strings.MetActive</listEntry>
+                <listEntry value="6">@Strings.MetBody</listEntry>
+                <listEntry value="7">@Strings.MetTemp</listEntry>
+                <listEntry value="11">@Strings.MetBattery</listEntry>
+            </settingConfig>
+        </setting>
+        <setting propertyKey="@Properties.Slot2" title="@Strings.Slot2Title">
+            <settingConfig type="list">
+                <listEntry value="0">@Strings.MetSteps</listEntry>
+                <listEntry value="1">@Strings.MetHR</listEntry>
+                <listEntry value="2">@Strings.MetCal</listEntry>
+                <listEntry value="3">@Strings.MetFloors</listEntry>
+                <listEntry value="4">@Strings.MetDist</listEntry>
+                <listEntry value="5">@Strings.MetActive</listEntry>
+                <listEntry value="6">@Strings.MetBody</listEntry>
+                <listEntry value="7">@Strings.MetTemp</listEntry>
+                <listEntry value="11">@Strings.MetBattery</listEntry>
+            </settingConfig>
+        </setting>
+        <setting propertyKey="@Properties.Slot3" title="@Strings.Slot3Title">
+            <settingConfig type="list">
+                <listEntry value="0">@Strings.MetSteps</listEntry>
+                <listEntry value="1">@Strings.MetHR</listEntry>
+                <listEntry value="2">@Strings.MetCal</listEntry>
+                <listEntry value="3">@Strings.MetFloors</listEntry>
+                <listEntry value="4">@Strings.MetDist</listEntry>
+                <listEntry value="5">@Strings.MetActive</listEntry>
+                <listEntry value="6">@Strings.MetBody</listEntry>
+                <listEntry value="7">@Strings.MetTemp</listEntry>
+                <listEntry value="11">@Strings.MetBattery</listEntry>
+            </settingConfig>
+        </setting>
+        <setting propertyKey="@Properties.Slot4" title="@Strings.Slot4Title">
+            <settingConfig type="list">
+                <listEntry value="0">@Strings.MetSteps</listEntry>
+                <listEntry value="1">@Strings.MetHR</listEntry>
+                <listEntry value="2">@Strings.MetCal</listEntry>
+                <listEntry value="3">@Strings.MetFloors</listEntry>
+                <listEntry value="4">@Strings.MetDist</listEntry>
+                <listEntry value="5">@Strings.MetActive</listEntry>
+                <listEntry value="6">@Strings.MetBody</listEntry>
+                <listEntry value="7">@Strings.MetTemp</listEntry>
+                <listEntry value="11">@Strings.MetBattery</listEntry>
+            </settingConfig>
+        </setting>
+        <setting propertyKey="@Properties.Top1" title="@Strings.Top1Title">
+            <settingConfig type="list">
+                <listEntry value="0">@Strings.MetSteps</listEntry>
+                <listEntry value="1">@Strings.MetHR</listEntry>
+                <listEntry value="2">@Strings.MetCal</listEntry>
+                <listEntry value="3">@Strings.MetFloors</listEntry>
+                <listEntry value="4">@Strings.MetDist</listEntry>
+                <listEntry value="5">@Strings.MetActive</listEntry>
+                <listEntry value="6">@Strings.MetBody</listEntry>
+                <listEntry value="7">@Strings.MetTemp</listEntry>
+                <listEntry value="8">@Strings.MetNotif</listEntry>
+                <listEntry value="9">@Strings.MetBT</listEntry>
+                <listEntry value="10">@Strings.MetWeather</listEntry>
+                <listEntry value="11">@Strings.MetBattery</listEntry>
+                <listEntry value="12">@Strings.MetNone</listEntry>
+                <listEntry value="13">@Strings.MetAlarm</listEntry>
+            </settingConfig>
+        </setting>
+        <setting propertyKey="@Properties.Top2" title="@Strings.Top2Title">
+            <settingConfig type="list">
+                <listEntry value="0">@Strings.MetSteps</listEntry>
+                <listEntry value="1">@Strings.MetHR</listEntry>
+                <listEntry value="2">@Strings.MetCal</listEntry>
+                <listEntry value="3">@Strings.MetFloors</listEntry>
+                <listEntry value="4">@Strings.MetDist</listEntry>
+                <listEntry value="5">@Strings.MetActive</listEntry>
+                <listEntry value="6">@Strings.MetBody</listEntry>
+                <listEntry value="7">@Strings.MetTemp</listEntry>
+                <listEntry value="8">@Strings.MetNotif</listEntry>
+                <listEntry value="9">@Strings.MetBT</listEntry>
+                <listEntry value="10">@Strings.MetWeather</listEntry>
+                <listEntry value="11">@Strings.MetBattery</listEntry>
+                <listEntry value="12">@Strings.MetNone</listEntry>
+                <listEntry value="13">@Strings.MetAlarm</listEntry>
+            </settingConfig>
+        </setting>
+        <setting propertyKey="@Properties.Top3" title="@Strings.Top3Title">
+            <settingConfig type="list">
+                <listEntry value="0">@Strings.MetSteps</listEntry>
+                <listEntry value="1">@Strings.MetHR</listEntry>
+                <listEntry value="2">@Strings.MetCal</listEntry>
+                <listEntry value="3">@Strings.MetFloors</listEntry>
+                <listEntry value="4">@Strings.MetDist</listEntry>
+                <listEntry value="5">@Strings.MetActive</listEntry>
+                <listEntry value="6">@Strings.MetBody</listEntry>
+                <listEntry value="7">@Strings.MetTemp</listEntry>
+                <listEntry value="8">@Strings.MetNotif</listEntry>
+                <listEntry value="9">@Strings.MetBT</listEntry>
+                <listEntry value="10">@Strings.MetWeather</listEntry>
+                <listEntry value="11">@Strings.MetBattery</listEntry>
+                <listEntry value="12">@Strings.MetNone</listEntry>
+                <listEntry value="13">@Strings.MetAlarm</listEntry>
+            </settingConfig>
+        </setting>
+        <setting propertyKey="@Properties.StatA" title="@Strings.StatATitle">
+            <settingConfig type="list">
+                <listEntry value="0">@Strings.MetSteps</listEntry>
+                <listEntry value="1">@Strings.MetHR</listEntry>
+                <listEntry value="2">@Strings.MetCal</listEntry>
+                <listEntry value="3">@Strings.MetFloors</listEntry>
+                <listEntry value="4">@Strings.MetDist</listEntry>
+                <listEntry value="5">@Strings.MetActive</listEntry>
+                <listEntry value="6">@Strings.MetBody</listEntry>
+                <listEntry value="7">@Strings.MetTemp</listEntry>
+                <listEntry value="8">@Strings.MetNotif</listEntry>
+                <listEntry value="9">@Strings.MetBT</listEntry>
+                <listEntry value="10">@Strings.MetWeather</listEntry>
+                <listEntry value="11">@Strings.MetBattery</listEntry>
+                <listEntry value="12">@Strings.MetNone</listEntry>
+                <listEntry value="13">@Strings.MetAlarm</listEntry>
+            </settingConfig>
+        </setting>
+        <setting propertyKey="@Properties.StatB" title="@Strings.StatBTitle">
+            <settingConfig type="list">
+                <listEntry value="0">@Strings.MetSteps</listEntry>
+                <listEntry value="1">@Strings.MetHR</listEntry>
+                <listEntry value="2">@Strings.MetCal</listEntry>
+                <listEntry value="3">@Strings.MetFloors</listEntry>
+                <listEntry value="4">@Strings.MetDist</listEntry>
+                <listEntry value="5">@Strings.MetActive</listEntry>
+                <listEntry value="6">@Strings.MetBody</listEntry>
+                <listEntry value="7">@Strings.MetTemp</listEntry>
+                <listEntry value="8">@Strings.MetNotif</listEntry>
+                <listEntry value="9">@Strings.MetBT</listEntry>
+                <listEntry value="10">@Strings.MetWeather</listEntry>
+                <listEntry value="11">@Strings.MetBattery</listEntry>
+                <listEntry value="12">@Strings.MetNone</listEntry>
+                <listEntry value="13">@Strings.MetAlarm</listEntry>
+            </settingConfig>
+        </setting>
+        <setting propertyKey="@Properties.Chart" title="@Strings.ChartTitle">
+            <settingConfig type="list">
+                <listEntry value="0">@Strings.ChHR</listEntry>
+                <listEntry value="1">@Strings.ChBody</listEntry>
+                <listEntry value="2">@Strings.ChStress</listEntry>
+                <listEntry value="3">@Strings.ChElev</listEntry>
+                <listEntry value="4">@Strings.ChSun</listEntry>
+                <listEntry value="5">@Strings.ChNone</listEntry>
+                <listEntry value="6">@Strings.ChWeather</listEntry>
+            </settingConfig>
+        </setting>
+        <setting propertyKey="@Properties.Lat" title="@Strings.LatTitle">
+            <settingConfig type="numeric" min="-90" max="90"/>
+        </setting>
+        <setting propertyKey="@Properties.Lon" title="@Strings.LonTitle">
+            <settingConfig type="numeric" min="-180" max="180"/>
+        </setting>
+        <setting propertyKey="@Properties.BgGlow" title="@Strings.BgGlowTitle">
+            <settingConfig type="boolean"/>
+        </setting>
+        <setting propertyKey="@Properties.TimeFont" title="@Strings.TimeFontTitle">
+            <settingConfig type="list">
+                <listEntry value="1">@Strings.FontCondBold</listEntry>
+                <listEntry value="2">@Strings.FontRegular</listEntry>
+                <listEntry value="3">@Strings.FontCondLight</listEntry>
+                <listEntry value="0">@Strings.FontClassicDigits</listEntry>
+                <listEntry value="4">@Strings.FontBionicBold</listEntry>
+                <listEntry value="5">@Strings.FontBionicRegular</listEntry>
+                <listEntry value="6">@Strings.FontSwiss</listEntry>
+                <listEntry value="8">@Strings.FontGarminThaiHot</listEntry>
+                <listEntry value="9">@Strings.FontGarminHot</listEntry>
+            </settingConfig>
+        </setting>
+        <setting propertyKey="@Properties.DateFont" title="@Strings.DateFontTitle">
+            <settingConfig type="list">
+                <listEntry value="1">@Strings.FontCondBold</listEntry>
+                <listEntry value="2">@Strings.FontRegular</listEntry>
+                <listEntry value="3">@Strings.FontCondLight</listEntry>
+                <listEntry value="4">@Strings.FontBionicBold</listEntry>
+                <listEntry value="5">@Strings.FontBionicRegular</listEntry>
+                <listEntry value="6">@Strings.FontSwiss</listEntry>
+                <listEntry value="0">@Strings.FontBuiltin</listEntry>
+            </settingConfig>
+        </setting>
+        <setting propertyKey="@Properties.RingFont" title="@Strings.RingFontTitle">
+            <settingConfig type="list">
+                <listEntry value="1">@Strings.FontCondBold</listEntry>
+                <listEntry value="2">@Strings.FontRegular</listEntry>
+                <listEntry value="3">@Strings.FontCondLight</listEntry>
+                <listEntry value="4">@Strings.FontBionicBold</listEntry>
+                <listEntry value="5">@Strings.FontBionicRegular</listEntry>
+                <listEntry value="6">@Strings.FontSwiss</listEntry>
+                <listEntry value="0">@Strings.FontBuiltin</listEntry>
+            </settingConfig>
+        </setting>
+        <setting propertyKey="@Properties.ItemFont" title="@Strings.ItemFontTitle">
+            <settingConfig type="list">
+                <listEntry value="1">@Strings.FontCondBold</listEntry>
+                <listEntry value="2">@Strings.FontRegular</listEntry>
+                <listEntry value="3">@Strings.FontCondLight</listEntry>
+                <listEntry value="4">@Strings.FontBionicBold</listEntry>
+                <listEntry value="5">@Strings.FontBionicRegular</listEntry>
+                <listEntry value="6">@Strings.FontSwiss</listEntry>
+                <listEntry value="0">@Strings.FontBuiltin</listEntry>
+            </settingConfig>
+        </setting>
+        <setting propertyKey="@Properties.SunFont" title="@Strings.SunFontTitle">
+            <settingConfig type="list">
+                <listEntry value="1">@Strings.FontCondBold</listEntry>
+                <listEntry value="2">@Strings.FontRegular</listEntry>
+                <listEntry value="3">@Strings.FontCondLight</listEntry>
+                <listEntry value="4">@Strings.FontBionicBold</listEntry>
+                <listEntry value="5">@Strings.FontBionicRegular</listEntry>
+                <listEntry value="6">@Strings.FontSwiss</listEntry>
+                <listEntry value="0">@Strings.FontBuiltin</listEntry>
+            </settingConfig>
+        </setting>
+        <setting propertyKey="@Properties.Color1" title="@Strings.Color1Title">
+            <settingConfig type="list">
+                <listEntry value="0">@Strings.ColPink</listEntry>
+                <listEntry value="1">@Strings.ColMint</listEntry>
+                <listEntry value="2">@Strings.ColBlue</listEntry>
+                <listEntry value="3">@Strings.ColYellow</listEntry>
+                <listEntry value="4">@Strings.ColOrange</listEntry>
+                <listEntry value="5">@Strings.ColPurple</listEntry>
+                <listEntry value="6">@Strings.ColCyan</listEntry>
+                <listEntry value="7">@Strings.ColLime</listEntry>
+                <listEntry value="8">@Strings.ColWhite</listEntry>
+                <listEntry value="9">@Strings.ColGrey</listEntry>
+                <listEntry value="10">@Strings.ColRed</listEntry>
+                <listEntry value="11">@Strings.ColRose</listEntry>
+                <listEntry value="12">@Strings.ColPeach</listEntry>
+                <listEntry value="13">@Strings.ColButter</listEntry>
+                <listEntry value="14">@Strings.ColLemon</listEntry>
+                <listEntry value="15">@Strings.ColSage</listEntry>
+                <listEntry value="16">@Strings.ColAqua</listEntry>
+                <listEntry value="17">@Strings.ColSky</listEntry>
+                <listEntry value="18">@Strings.ColPeriwinkle</listEntry>
+                <listEntry value="19">@Strings.ColLavender</listEntry>
+                <listEntry value="20">@Strings.ColLilac</listEntry>
+                <listEntry value="21">@Strings.ColCoral</listEntry>
+                <listEntry value="22">@Strings.ColPowder</listEntry>
+            </settingConfig>
+        </setting>
+        <setting propertyKey="@Properties.Color2" title="@Strings.Color2Title">
+            <settingConfig type="list">
+                <listEntry value="0">@Strings.ColPink</listEntry>
+                <listEntry value="1">@Strings.ColMint</listEntry>
+                <listEntry value="2">@Strings.ColBlue</listEntry>
+                <listEntry value="3">@Strings.ColYellow</listEntry>
+                <listEntry value="4">@Strings.ColOrange</listEntry>
+                <listEntry value="5">@Strings.ColPurple</listEntry>
+                <listEntry value="6">@Strings.ColCyan</listEntry>
+                <listEntry value="7">@Strings.ColLime</listEntry>
+                <listEntry value="8">@Strings.ColWhite</listEntry>
+                <listEntry value="9">@Strings.ColGrey</listEntry>
+                <listEntry value="10">@Strings.ColRed</listEntry>
+                <listEntry value="11">@Strings.ColRose</listEntry>
+                <listEntry value="12">@Strings.ColPeach</listEntry>
+                <listEntry value="13">@Strings.ColButter</listEntry>
+                <listEntry value="14">@Strings.ColLemon</listEntry>
+                <listEntry value="15">@Strings.ColSage</listEntry>
+                <listEntry value="16">@Strings.ColAqua</listEntry>
+                <listEntry value="17">@Strings.ColSky</listEntry>
+                <listEntry value="18">@Strings.ColPeriwinkle</listEntry>
+                <listEntry value="19">@Strings.ColLavender</listEntry>
+                <listEntry value="20">@Strings.ColLilac</listEntry>
+                <listEntry value="21">@Strings.ColCoral</listEntry>
+                <listEntry value="22">@Strings.ColPowder</listEntry>
+            </settingConfig>
+        </setting>
+        <setting propertyKey="@Properties.Color3" title="@Strings.Color3Title">
+            <settingConfig type="list">
+                <listEntry value="0">@Strings.ColPink</listEntry>
+                <listEntry value="1">@Strings.ColMint</listEntry>
+                <listEntry value="2">@Strings.ColBlue</listEntry>
+                <listEntry value="3">@Strings.ColYellow</listEntry>
+                <listEntry value="4">@Strings.ColOrange</listEntry>
+                <listEntry value="5">@Strings.ColPurple</listEntry>
+                <listEntry value="6">@Strings.ColCyan</listEntry>
+                <listEntry value="7">@Strings.ColLime</listEntry>
+                <listEntry value="8">@Strings.ColWhite</listEntry>
+                <listEntry value="9">@Strings.ColGrey</listEntry>
+                <listEntry value="10">@Strings.ColRed</listEntry>
+                <listEntry value="11">@Strings.ColRose</listEntry>
+                <listEntry value="12">@Strings.ColPeach</listEntry>
+                <listEntry value="13">@Strings.ColButter</listEntry>
+                <listEntry value="14">@Strings.ColLemon</listEntry>
+                <listEntry value="15">@Strings.ColSage</listEntry>
+                <listEntry value="16">@Strings.ColAqua</listEntry>
+                <listEntry value="17">@Strings.ColSky</listEntry>
+                <listEntry value="18">@Strings.ColPeriwinkle</listEntry>
+                <listEntry value="19">@Strings.ColLavender</listEntry>
+                <listEntry value="20">@Strings.ColLilac</listEntry>
+                <listEntry value="21">@Strings.ColCoral</listEntry>
+                <listEntry value="22">@Strings.ColPowder</listEntry>
+            </settingConfig>
+        </setting>
+        <setting propertyKey="@Properties.Color4" title="@Strings.Color4Title">
+            <settingConfig type="list">
+                <listEntry value="0">@Strings.ColPink</listEntry>
+                <listEntry value="1">@Strings.ColMint</listEntry>
+                <listEntry value="2">@Strings.ColBlue</listEntry>
+                <listEntry value="3">@Strings.ColYellow</listEntry>
+                <listEntry value="4">@Strings.ColOrange</listEntry>
+                <listEntry value="5">@Strings.ColPurple</listEntry>
+                <listEntry value="6">@Strings.ColCyan</listEntry>
+                <listEntry value="7">@Strings.ColLime</listEntry>
+                <listEntry value="8">@Strings.ColWhite</listEntry>
+                <listEntry value="9">@Strings.ColGrey</listEntry>
+                <listEntry value="10">@Strings.ColRed</listEntry>
+                <listEntry value="11">@Strings.ColRose</listEntry>
+                <listEntry value="12">@Strings.ColPeach</listEntry>
+                <listEntry value="13">@Strings.ColButter</listEntry>
+                <listEntry value="14">@Strings.ColLemon</listEntry>
+                <listEntry value="15">@Strings.ColSage</listEntry>
+                <listEntry value="16">@Strings.ColAqua</listEntry>
+                <listEntry value="17">@Strings.ColSky</listEntry>
+                <listEntry value="18">@Strings.ColPeriwinkle</listEntry>
+                <listEntry value="19">@Strings.ColLavender</listEntry>
+                <listEntry value="20">@Strings.ColLilac</listEntry>
+                <listEntry value="21">@Strings.ColCoral</listEntry>
+                <listEntry value="22">@Strings.ColPowder</listEntry>
+            </settingConfig>
+        </setting>
+    </settings>
+</resources>

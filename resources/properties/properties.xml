@@ -1,0 +1,26 @@
+<resources>
+    <properties>
+        <property id="Slot1" type="number">0</property>
+        <property id="Slot2" type="number">3</property>
+        <property id="Slot3" type="number">5</property>
+        <property id="Slot4" type="number">6</property>
+        <property id="Top1" type="number">8</property>
+        <property id="Top2" type="number">9</property>
+        <property id="Top3" type="number">13</property>
+        <property id="StatA" type="number">2</property>
+        <property id="StatB" type="number">1</property>
+        <property id="Chart" type="number">0</property>
+        <property id="BgGlow" type="boolean">true</property>
+        <property id="TimeFont" type="number">1</property>
+        <property id="DateFont" type="number">1</property>
+        <property id="RingFont" type="number">1</property>
+        <property id="ItemFont" type="number">1</property>
+        <property id="SunFont" type="number">1</property>
+        <property id="Lat" type="float">50.45</property>
+        <property id="Lon" type="float">30.52</property>
+        <property id="Color1" type="number">14</property>
+        <property id="Color2" type="number">14</property>
+        <property id="Color3" type="number">18</property>
+        <property id="Color4" type="number">19</property>
+    </properties>
+</resources>
