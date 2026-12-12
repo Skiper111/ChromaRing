@@ -9,7 +9,7 @@
         <property id="Top3" type="number">13</property>
         <property id="StatA" type="number">2</property>
         <property id="StatB" type="number">1</property>
-        <property id="Chart" type="number">0</property>
+        <property id="Chart" type="number">4</property>
         <property id="BgGlow" type="boolean">true</property>
         <property id="TimeFont" type="number">1</property>
         <property id="DateFont" type="number">1</property>

@@ -105,8 +105,8 @@ class ChromaRingView extends WatchUi.WatchFace {
                 n(9 * _sc), n(8 * _sc), (h * 0.045).toNumber(), w);
         // row under the time: 2 user-selectable items
         drawRow(dc, [prop("StatA", 2), prop("StatB", 1)],
-                _cx + OFF_STATS_X, _cy + n(_R * 0.45) + OFF_STATS_Y,
-                n(6 * _sc), n(16 * _sc), (h * 0.052).toNumber(), w);
+                _cx + OFF_STATS_X, _cy + n(_R * 0.37) + OFF_STATS_Y,
+                n(8 * _sc), n(20 * _sc), (h * 0.08).toNumber(), w);
 
         drawBottom(dc, w, h);
     }
@@ -200,8 +200,8 @@ class ChromaRingView extends WatchUi.WatchFace {
     private function drawDateBlock(dc as Dc, w as Number, h as Number, withBattery as Boolean) as Void {
         var info = Gregorian.info(Time.now(), Time.FORMAT_MEDIUM);
         var date = Lang.format("$1$ $2$", [info.day_of_week, info.day]);
-        var f = textFont(dc, date, (h * 0.052).toNumber(), (w * 0.5).toNumber(), "DateFont");
-        var y = _cy - n(_R * 0.40) + OFF_DATE_Y;
+        var f = textFont(dc, date, (h * 0.08).toNumber(), (w * 0.5).toNumber(), "DateFont");
+        var y = _cy - n(_R * 0.3) + OFF_DATE_Y;
         var left = Graphics.TEXT_JUSTIFY_LEFT | Graphics.TEXT_JUSTIFY_VCENTER;
 
         if (!withBattery) {
@@ -219,8 +219,8 @@ class ChromaRingView extends WatchUi.WatchFace {
         var batW = n(batH * 1.8);
         var nubW = n(batH * 0.18);
         if (nubW < 2) { nubW = 2; }
-        var gap = n(12 * _sc);
-        var gap2 = n(5 * _sc);
+        var gap = n(14 * _sc);
+        var gap2 = n(6 * _sc);
 
         var dateW = dc.getTextWidthInPixels(date, f);
         var pctW = dc.getTextWidthInPixels(pct, f);
@@ -318,7 +318,7 @@ class ChromaRingView extends WatchUi.WatchFace {
         if (pw < 4) { pw = 4; }
 
         for (var i = 0; i < 4; i++) {
-            var a0 = 76 - i * 90;                 // scale start (graphics angle)
+            var a0 = 73 - i * 90;                 // scale start (graphics angle)
             var a1 = 3 - i * 90;                  // scale end
 
             var v = getMetric(slotId(i))[0] as Float;
@@ -341,12 +341,12 @@ class ChromaRingView extends WatchUi.WatchFace {
     }
 
     private function drawSegmentIcons(dc as Dc) as Void {
-        var s = n(7 * _sc);
+        var s = n(10 * _sc);
         for (var i = 0; i < 4; i++) {
             var id = slotId(i);
-            var rad = Math.toRadians(i * 90 + 7);             // clockwise from 12 o'clock
-            var x = _cx + OFF_RING_X + n(_R * Math.sin(rad));
-            var y = _cy + OFF_RING_Y - n(_R * Math.cos(rad));
+            var rad = Math.toRadians(i * 90 + 9);             // clockwise from 12 o'clock
+            var x = _cx + OFF_RING_X + n((_R - 10) * Math.sin(rad));
+            var y = _cy + OFF_RING_Y - n((_R - 10) * Math.cos(rad));
             var m = getMetric(id);
             var active = !((m[1] as String).equals("--"));
             drawIcon(dc, (id == 11) ? 14 : id, x, y, s, active ? ICON_COLOR : ICON_DIM);
@@ -580,7 +580,7 @@ class ChromaRingView extends WatchUi.WatchFace {
             return;
         }
         var cx = _cx + OFF_CHART_X;
-        var yTop = _cy + n(_R * 0.58) + OFF_CHART_Y;
+        var yTop = _cy + n(_R * 0.52) + OFF_CHART_Y;
         var ht = n(_R * 0.22);
 
         if (kind == 4) {
@@ -739,7 +739,7 @@ class ChromaRingView extends WatchUi.WatchFace {
 
     // Weather under the time: icon + temperature (+ low / high), one row.
     private function drawWeatherBlock(dc as Dc, cx as Number, yc as Number, w as Number, h as Number) as Void {
-        var s = n(8 * _sc);
+        var s = n(10 * _sc);
         var left = Graphics.TEXT_JUSTIFY_LEFT | Graphics.TEXT_JUSTIFY_VCENTER;
         var kind = 2;
         var t = "--";
@@ -762,9 +762,9 @@ class ChromaRingView extends WatchUi.WatchFace {
             }
         }
 
-        var f1 = textFont(dc, t, (h * 0.055).toNumber(), (w * 0.2).toNumber(), "SunFont");
-        var f2 = textFont(dc, range, (h * 0.04).toNumber(), (w * 0.2).toNumber(), "SunFont");
-        var gap = n(6 * _sc);
+        var f1 = textFont(dc, t, (h * 0.075).toNumber(), (w * 0.26).toNumber(), "SunFont");
+        var f2 = textFont(dc, range, (h * 0.052).toNumber(), (w * 0.26).toNumber(), "SunFont");
+        var gap = n(8 * _sc);
         var w1 = dc.getTextWidthInPixels(t, f1);
         var w2 = (range.length() > 0) ? dc.getTextWidthInPixels(range, f2) : 0;
         var total = 2 * s + gap + w1 + ((w2 > 0) ? gap + w2 : 0);
@@ -781,7 +781,7 @@ class ChromaRingView extends WatchUi.WatchFace {
 
     // Sunrise and sunset side by side, one row.
     private function drawSunTimes(dc as Dc, cx as Number, yc as Number, w as Number, h as Number) as Void {
-        var s = n(7 * _sc);
+        var s = n(9 * _sc);
         var left = Graphics.TEXT_JUSTIFY_LEFT | Graphics.TEXT_JUSTIFY_VCENTER;
         var sr = "--:--";
         var ss = "--:--";
@@ -803,11 +803,11 @@ class ChromaRingView extends WatchUi.WatchFace {
             }
         }
 
-        var f = textFont(dc, sr, (h * 0.046).toNumber(), (w * 0.2).toNumber(), "SunFont");
+        var f = textFont(dc, sr, (h * 0.064).toNumber(), (w * 0.26).toNumber(), "SunFont");
         var t1 = dc.getTextWidthInPixels(sr, f);
         var t2 = dc.getTextWidthInPixels(ss, f);
-        var tgap = n(4 * _sc);
-        var gap = n(14 * _sc);
+        var tgap = n(5 * _sc);
+        var gap = n(20 * _sc);
         var total = (2 * s + tgap + t1) + gap + (2 * s + tgap + t2);
         var x = cx - total / 2;
         var col = ok ? ICON_COLOR : ICON_DIM;
