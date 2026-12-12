@@ -105,7 +105,7 @@ class ChromaRingView extends WatchUi.WatchFace {
                 n(9 * _sc), n(8 * _sc), (h * 0.045).toNumber(), w);
         // row under the time: 2 user-selectable items
         drawRow(dc, [prop("StatA", 2), prop("StatB", 1)],
-                _cx + OFF_STATS_X, _cy + n(_R * 0.37) + OFF_STATS_Y,
+                _cx + OFF_STATS_X, _cy + n(_R * 0.4) + OFF_STATS_Y,
                 n(8 * _sc), n(20 * _sc), (h * 0.08).toNumber(), w);
 
         drawBottom(dc, w, h);
@@ -201,7 +201,7 @@ class ChromaRingView extends WatchUi.WatchFace {
         var info = Gregorian.info(Time.now(), Time.FORMAT_MEDIUM);
         var date = Lang.format("$1$ $2$", [info.day_of_week, info.day]);
         var f = textFont(dc, date, (h * 0.08).toNumber(), (w * 0.5).toNumber(), "DateFont");
-        var y = _cy - n(_R * 0.3) + OFF_DATE_Y;
+        var y = _cy - n(_R * 0.37) + OFF_DATE_Y;
         var left = Graphics.TEXT_JUSTIFY_LEFT | Graphics.TEXT_JUSTIFY_VCENTER;
 
         if (!withBattery) {
